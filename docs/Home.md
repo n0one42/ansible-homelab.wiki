@@ -23,13 +23,13 @@ Before you begin, ensure you have the following:
 
 For secure access to your VMs, you'll need to generate SSH keys. We recommend using a YubiKey for added security.
 
-[View SSH Key Generation Guide](SSH-Key-Generation-Guide)
+[View SSH Key Generation Guide](docs/common/SSH-Key-Generation-Guide)
 
 ## Proxmox VM Template Creation
 
 Create an Ubuntu Server VM template that will serve as the base for all your VMs.
 
-[View Proxmox VM Template Creation Guide](docs/proxmox_vm_template.md)
+[View Proxmox VM Template Creation Guide](docs/proxmox_vm_template)
 
 ## Proxmox Provisioning
 
