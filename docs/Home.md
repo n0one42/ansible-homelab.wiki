@@ -23,13 +23,13 @@ Before you begin, ensure you have the following:
 
 For secure access to your VMs, you'll need to generate SSH keys. We recommend using a YubiKey for added security.
 
-[View SSH Key Generation Guide](common/SSH-Key-Generation-Guide)
+[View SSH Key Generation Guide](SSH-Key-Generation-Guide)
 
 ## Proxmox VM Template Creation
 
 Create an Ubuntu Server VM template that will serve as the base for all your VMs.
 
-[View Proxmox VM Template Creation Guide](docs/proxmox_vm_template)
+[View Proxmox VM Template Creation Guide](proxmox_vm_template)
 
 ## Proxmox Provisioning
 
@@ -37,18 +37,16 @@ Create an Ubuntu Server VM template that will serve as the base for all your VMs
 
 In the future, this section will cover the use of our custom Proxmox provisioning Ansible role to set up SSH ports, SSH keys, and other initial configurations.
 
-[View Proxmox Provisioning Guide (Under Development)](docs/proxmox_provisioning.md)
+[View Proxmox Provisioning Guide (Under Development)](proxmox_provisioning.md)
 
 ## VM Deployment
 
 Deploy the VMs using the template created earlier and configure them for your specific needs.
 
-[View VM Deployment Guide](docs/vm_deployment.md)
+[View VM Deployment Guide](vm_deployment.md)
 
 ## Service Configuration
 
 Configure the various services (Traefik, CrowdSec, Loki, etc.) on each VM.
 
-[View Service Configuration Guide](docs/service_configuration.md)
-
-For more detailed information on each component, please refer to the individual documentation in the `docs/` directory.
+[View Service Configuration Guide](service_configuration.md)
