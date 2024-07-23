@@ -1,14 +1,12 @@
 We are using the Ubuntu 24.04 Server for this purpose.
 
-<details>
-<summary>Upload the latest image to the proxmox server</summary>
+
+### Upload the latest image to the proxmox server
 https://mirror.init7.net/ubuntu-releases/24.04/ubuntu-24.04-live-server-amd64.iso
 
 ![image](https://github.com/user-attachments/assets/dab48eac-964f-4540-ae73-d196fd7522c7)
-</details>
 
-<details>
-<summary>Create the vm template</summary>
+### Create the vm template
 
 ![image](https://github.com/user-attachments/assets/f7070e0f-d650-4cf4-8aa8-6405d46a7625)
 ![image](https://github.com/user-attachments/assets/6835489a-3072-418f-a5b7-d9e17741c4e2)
@@ -17,4 +15,16 @@ https://mirror.init7.net/ubuntu-releases/24.04/ubuntu-24.04-live-server-amd64.is
 ![image](https://github.com/user-attachments/assets/4d8d194e-f9c0-4b58-a01e-8f3bf58f7098)
 ![image](https://github.com/user-attachments/assets/4de0d391-f524-4177-a614-2f39f3a56cc8)
 ![image](https://github.com/user-attachments/assets/573eeea8-14d0-4a2c-88f4-f0913a87d212)
-</details>
+
+### Start the VM and Install everything
+- [X] Ubuntu Server
+- [ ] Ubuntu Server (minimized)
+- [ ] Search for third-party drivers
+- DHCP
+- [X] Use an entire disk
+- [ ] Set up this disk as an LVM group
+- [X] Install OpenSSH server
+
+![image](https://github.com/user-attachments/assets/e870cdad-0f82-485e-a9e5-a249a6107bb0)
+- Password: `Temp#1234`
+- [X] Install OpenSSH server
