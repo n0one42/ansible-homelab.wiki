@@ -85,4 +85,14 @@ sudo reboot
 
 ### Login as qwertz with the key (id_ecdsa_sk / id_ed25519) and continue the configuration 
 `ssh -o IdentitiesOnly=yes -o IdentityFile=~/.ssh/id_ecdsa_sk qwertz@10.0.100.x -p 2222`
-- Check if the password works with sudo -v to ensure the password matches.
+- Check if the password works with sudo -v to ensure the password matches. (No output is a good output).
+- `sudo userdel -r tempuser`
+sudo poweroff
+
+### Configure vm
+- Remove CD Drive
+- Enable Protection under options
+- Convert to template
+
+### Note
+Even if its called a "template" I will not convert it to a template. The reason is simple. This way, I have the opportunity to still 
