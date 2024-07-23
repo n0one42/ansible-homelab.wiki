@@ -28,3 +28,19 @@ https://mirror.init7.net/ubuntu-releases/24.04/ubuntu-24.04-live-server-amd64.is
 ![image](https://github.com/user-attachments/assets/e870cdad-0f82-485e-a9e5-a249a6107bb0)
 - Password: `Temp#1234`
 - [X] Install OpenSSH server
+
+### SSH into and configure it
+To make it easier for copy / pasting, it its best to login and to get the ip of it. Then ssh into it.
+
+```bash
+ssh tempuser@10.0.100.x
+
+sudo apt update && sudo apt upgrade -y
+sudo apt install qemu-guest-agent -y
+sudo groupadd -g 1022 qwertz 
+sudo useradd -u 1022 -g 1022 -m -s /bin/bash qwertz
+sudo mkdir -p /home/qwertz/.ssh
+# paste id_ecdsa_sk.pub into /home/qwertz/.ssh/authorized_keys 
+
+
+```
