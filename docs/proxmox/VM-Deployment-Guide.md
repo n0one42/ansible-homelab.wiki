@@ -8,3 +8,4 @@ We will create 3 VMs based on the previous created proxmox template
 
 Start each VM one by one!
 The reason for this is, because we cloned them, even if they got by proxmox automatically a new generated mac address, they still have the same hostname and vm id. Therefore we have to make the vm unique!
+By default, all clones will have the same ip address of the template. Therefore we can use this initially to run our playbook against it.
