@@ -1,3 +1,8 @@
 We will create 3 VMs based on the previous created proxmox template
 
 ![image](https://github.com/user-attachments/assets/2927d91a-78d4-47bd-82d1-f7d53f820cbe)
+
+![image](https://github.com/user-attachments/assets/00bffbd9-da9b-4d08-8d20-724ce29d9b7c)
+
+![image](https://github.com/user-attachments/assets/90d4e276-51d9-437b-8845-98a8f8d40f70)
+
