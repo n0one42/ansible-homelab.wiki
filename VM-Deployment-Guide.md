@@ -6,3 +6,5 @@ We will create 3 VMs based on the previous created proxmox template
 
 ![image](https://github.com/user-attachments/assets/90d4e276-51d9-437b-8845-98a8f8d40f70)
 
+Start each VM one by one!
+The reason for this is, because we cloned them, even if they got by proxmox automatically a new generated mac address, they still have the same hostname and vm id. Therefore we have to make the vm unique!
