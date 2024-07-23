@@ -40,7 +40,45 @@ sudo apt install qemu-guest-agent -y
 sudo groupadd -g 1022 qwertz 
 sudo useradd -u 1022 -g 1022 -m -s /bin/bash qwertz
 sudo mkdir -p /home/qwertz/.ssh
-# paste id_ecdsa_sk.pub into /home/qwertz/.ssh/authorized_keys 
-
-
+# paste your id_ed25519.pub / id_ecdsa_sk.pub content into /home/qwertz/.ssh/authorized_keys
+echo 'YOUR_FILE_PUB_KEY_CONTENT_HERE' | sudo tee -a /home/qwertz/.ssh/authorized_keys > /dev/null
+sudo chmod 600 /home/qwertz/.ssh/authorized_keys
+sudo chown -R qwertz:qwertz /home/qwertz/.ssh
+openssl passwd -6
+# Enter your rly strong password twice and remember it!
+sudo usermod -aG sudo qwertz
+sudo usermod --password 'PASTE_HASHED_PW_STARTING_WITH_$6$' qwertz
 ```
+
+#### Hardening
+`sudo nano /etc/ssh/sshd_config.d/10-custom-settings.conf`
+
+```bash
+Port 2222
+PasswordAuthentication no
+PermitEmptyPasswords no
+GSSAPIAuthentication no
+X11Forwarding no
+UseDNS no
+PermitRootLogin no
+ChallengeResponseAuthentication no
+AllowUsers qwertz
+```
+
+```bash
+sudo chmod 600 /etc/ssh/sshd_config.d/10-custom-settings.conf
+sudo systemctl restart ssh
+```
+
+#### Adding to passwordless sudo
+`EDITOR=nano sudo visudo -f /etc/sudoers.d/qwertz`
+```bash
+# Allow passwordless sudo for specific user
+qwertz ALL=(ALL) NOPASSWD:ALL
+```
+
+```bash
+sudo chmod 440 /etc/sudoers.d/qwertz
+sudo chown root:root /etc/sudoers.d/qwertz
+```
+reboot
