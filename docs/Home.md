@@ -29,7 +29,7 @@ For secure access to your VMs, you'll need to generate SSH keys. We recommend us
 
 Create an Ubuntu Server VM template that will serve as the base for all your VMs.
 
-[View Proxmox VM Template Creation Guide](proxmox_vm_template)
+[View Proxmox VM Template Creation Guide](Proxmox-VM-Template-Creation-Guide)
 
 ## Proxmox Provisioning
 
