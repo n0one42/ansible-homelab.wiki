@@ -80,5 +80,9 @@ qwertz ALL=(ALL) NOPASSWD:ALL
 ```bash
 sudo chmod 440 /etc/sudoers.d/qwertz
 sudo chown root:root /etc/sudoers.d/qwertz
+sudo reboot
 ```
-reboot
+
+### Login as qwertz with the key (id_ecdsa_sk / id_ed25519) and continue the configuration 
+`ssh -o IdentitiesOnly=yes -o IdentityFile=~/.ssh/id_ecdsa_sk qwertz@10.0.100.x -p 2222`
+- Check if the password works with sudo -v to ensure the password matches.
