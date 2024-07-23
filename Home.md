@@ -23,7 +23,7 @@ Before you begin, ensure you have the following:
 
 For secure access to your VMs, you'll need to generate SSH keys. We recommend using a YubiKey for added security.
 
-[View SSH Key Generation Guide](docs/ssh_key_generation.md)
+[View SSH Key Generation Guide](docs/SSH-Key-Generation-Guide.md)
 
 ## Proxmox VM Template Creation
 
