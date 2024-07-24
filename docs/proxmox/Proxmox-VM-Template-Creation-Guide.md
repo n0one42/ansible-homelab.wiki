@@ -36,7 +36,7 @@ https://mirror.init7.net/ubuntu-releases/24.04/ubuntu-24.04-live-server-amd64.is
 To make it easier for copy / pasting, it its best to login and to get the ip of it. Then ssh into it.
 
 ```bash
-ssh tempuser@10.0.100.x
+ssh tempuser@10.0.100.100
 
 sudo apt update && sudo apt upgrade -y
 sudo apt install qemu-guest-agent -y
@@ -87,15 +87,11 @@ sudo reboot
 ```
 
 ### Login as qwertz with the key (id_ecdsa_sk / id_ed25519) and continue the configuration 
-`ssh -o IdentitiesOnly=yes -o IdentityFile=~/.ssh/id_ecdsa_sk qwertz@10.0.100.x -p 2222`
+`ssh -o IdentitiesOnly=yes -o IdentityFile=~/.ssh/id_ecdsa_sk qwertz@10.0.100.100 -p 2222`
 - Check if the password works with sudo -v to ensure the password matches. (No output is a good output).
 - `sudo userdel -r tempuser`
 sudo poweroff
 
 ### Configure vm
 - Remove CD Drive
-- Enable Protection under options
 - Convert to template
-
-### Note
-Even if its called a "template" I will not convert it to a template. The reason is simple. This way, I have the opportunity to still 
