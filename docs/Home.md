@@ -1,3 +1,18 @@
+## Pre-requisites
+
+Before you begin, please ensure you have completed the following setup steps:
+
+
+### Networking
+
+- **VLAN Configuration**: Ensure that your network VLANs are properly configured. This may involve setting up VLAN tags on your switches and ensuring that your devices are connected to the correct VLANs.
+- **IP Addressing**: Assign static IP addresses to your devices as needed. Ensure that all devices can communicate with each other over the network.
+- **Firewall Rules**: Configure firewall rules to allow necessary traffic between devices. This may include opening specific ports or allowing certain protocols.
+
+### SSH Key Generation
+
+
+
 # Setup Guide
 
 This guide will walk you through the process of setting up the environment for our Ansible-powered secure Docker Compose infrastructure.
