@@ -1,4 +1,5 @@
 We are using the Ubuntu 24.04 Server for this purpose.
+I am not using cloud-init because I got some problems in the past and I do not like it. Also this is a one time process which is fast enough to do.
 
 
 ### Upload the latest image to the proxmox server
