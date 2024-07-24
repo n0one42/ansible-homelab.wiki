@@ -21,7 +21,9 @@ https://mirror.init7.net/ubuntu-releases/24.04/ubuntu-24.04-live-server-amd64.is
 - [X] Ubuntu Server
 - [ ] Ubuntu Server (minimized)
 - [ ] Search for third-party drivers
-- DHCP
+
+![image](https://github.com/user-attachments/assets/4693ae32-bb9d-4214-8ba1-d1a6881feef9)
+
 - [X] Use an entire disk
 - [ ] Set up this disk as an LVM group
 - [X] Install OpenSSH server
