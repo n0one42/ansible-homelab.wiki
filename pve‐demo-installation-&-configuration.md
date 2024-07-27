@@ -14,3 +14,6 @@ In order to proceed, you need to upload your pub key to the server.
 ### Advanced (Yubikey)
 
 `ssh-copy-id -i ~/.ssh/id_ecdsa_sk.pub root@192.168.1.210`
+
+Hint!
+For most security, I will always use yubikey. Therefore, you have to adapt your code!
