@@ -63,3 +63,7 @@ ChallengeResponseAuthentication no
 chmod 600 /etc/ssh/sshd_config.d/10-custom-settings.conf
 systemctl restart ssh
 ```
+
+#### Hint
+When using Include /etc/ssh/sshd_config.d/*.conf, the first obtained value for each configuration parameter is used, even if it appears later in the configuration files. So in your example, if 10-settings has Port 22 and 20-settings has Port 2222, the effective port will be 22 because it appears first in the configuration files.
+So in summary, when using the Include directive to load additional configuration files, the order of the files matters. The settings in the file that is processed first will take precedence, even if a different value for the same setting appears in a file processed later.
