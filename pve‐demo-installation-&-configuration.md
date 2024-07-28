@@ -80,9 +80,11 @@ We will now set up the advanced version. !WARNING! Changing this can lead to an 
 Also note, I have in this setup only one physical network port. A bond would still work even with one port. We will just create the requirements if in the future we would add an additional network card.
 
 1. Remove the vmbr0
+
 ![image](https://github.com/user-attachments/assets/4bb9ced1-f58f-49cd-99ce-133998393dc9)
 
 2. Creating the Linux Bond
+
 ![image](https://github.com/user-attachments/assets/f9ffe1cb-965a-4d41-ad01-35cff0ad860f)
 
 3. Creating the Linux VLANs
