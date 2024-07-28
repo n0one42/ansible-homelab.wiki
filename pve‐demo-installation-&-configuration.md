@@ -68,6 +68,11 @@ systemctl restart ssh
 When using `Include /etc/ssh/sshd_config.d/*.conf`, the first obtained value for each configuration parameter is used, even if it appears later in the configuration files. So in this example, if 10-settings has Port 22 and 20-settings has Port 2222, the effective port will be 22 because it appears first in the configuration files.
 So in summary, when using the Include directive to load additional configuration files, the order of the files matters. The settings in the file that is processed first will take precedence, even if a different value for the same setting appears in a file processed later.
 
+### Enabling Snippets
+We will need this later on for our cloud-init vms.
+
+![image](https://github.com/user-attachments/assets/f40c426f-3408-43ef-869d-b642223dbca9)
+
 ## Networking
 
 Now it depends if you want an simple or an advanced (recommended) setup. In this guide, I will always use the advanced mode. Therefore you have to set some configurations. First of all, you have to make sure, your proxmox gets the 2 vlan tags. One for infrastructure management, and one for a dmz network.
