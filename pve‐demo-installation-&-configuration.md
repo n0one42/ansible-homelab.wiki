@@ -76,3 +76,15 @@ Now it depends if you want an simple or an advanced (recommended) setup. In this
 Therefore initially your setup would looks like this:
 ![image](https://github.com/user-attachments/assets/5a87b2a3-2abe-4039-9802-1e63ee4e07ff)
 
+We will now set up the advanced version. !WARNING! Changing this can lead to an unreachable pve server over the network. (serial / direct attachment will still work).
+Also note, I have in this setup only one physical network port. A bond would still work even with one port. We will just create the requirements if in the future we would add an additional network card.
+
+1. Remove the vmbr0
+![image](https://github.com/user-attachments/assets/4bb9ced1-f58f-49cd-99ce-133998393dc9)
+
+1. Creating the Linux Bond
+![image](https://github.com/user-attachments/assets/f9ffe1cb-965a-4d41-ad01-35cff0ad860f)
+
+2. Creating the Linux VLANs
+![image](https://github.com/user-attachments/assets/e740a940-9f72-4f39-a812-fb2e5dd621e2)
+
