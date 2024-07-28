@@ -82,9 +82,17 @@ Also note, I have in this setup only one physical network port. A bond would sti
 1. Remove the vmbr0
 ![image](https://github.com/user-attachments/assets/4bb9ced1-f58f-49cd-99ce-133998393dc9)
 
-1. Creating the Linux Bond
+2. Creating the Linux Bond
 ![image](https://github.com/user-attachments/assets/f9ffe1cb-965a-4d41-ad01-35cff0ad860f)
 
-2. Creating the Linux VLANs
-![image](https://github.com/user-attachments/assets/e740a940-9f72-4f39-a812-fb2e5dd621e2)
+3. Creating the Linux VLANs
 
+![image](https://github.com/user-attachments/assets/5e6db81c-df41-4bcb-a2d8-274b498ac2b8)
+![image](https://github.com/user-attachments/assets/f9ba9ede-3f48-4f0d-b542-91fcadb1513f)
+
+4. Create the Linux Bridges
+
+![image](https://github.com/user-attachments/assets/df402fff-2fb7-41d3-8b66-8605251c8468)
+![image](https://github.com/user-attachments/assets/65806cec-b42e-4e90-9cec-b0806ae31bc2)
+
+5. Apply Configuration, and now you should be able to access the Web GUI of Proxmox under the address => https://10.0.5.10:8006
