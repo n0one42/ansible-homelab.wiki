@@ -18,3 +18,14 @@ In order to proceed, you need to upload your pub key to the server.
 Hint!
 For the highest security, YubiKey is recommended. YubiKey requires touch!
 
+## Manual Configuration
+
+To avoid overextended automation for one time configuration, I will let it uncomplicated. Therefore you have to configure some parts manually. In the future, I will probably also automate this part but for now, it will remain a manual process. Therefore, the Password at the installation should remain `Temp#1234` to have the opportunity to automate this part also.
+
+### Set Repositories
+- Disable enterprise repositories for proxmox and ceph.
+- Enable non-subscription repositories.
+![image](https://github.com/user-attachments/assets/c6117d40-ee80-458b-a780-2e3d2fd5d6dc)
+
+
+
