@@ -49,7 +49,7 @@ nano /etc/ssh/sshd_config.d/10-custom-settings.conf
 ```
 
 ```sh
-Port 2242
+Port 2222
 PasswordAuthentication no
 PermitEmptyPasswords no
 GSSAPIAuthentication no
