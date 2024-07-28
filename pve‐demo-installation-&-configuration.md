@@ -27,5 +27,39 @@ To avoid overextended automation for one time configuration, I will let it uncom
 - Enable non-subscription repositories.
 ![image](https://github.com/user-attachments/assets/c6117d40-ee80-458b-a780-2e3d2fd5d6dc)
 
+### Update / Upgrade
 
+- Refresh, Upgrade and restart your proxmox
+![image](https://github.com/user-attachments/assets/40249c2c-0813-4d8b-bef4-2fb44c95541a)
 
+### Password
+
+Set a rly strong password. You can also enable TFA(2fa) if you want.
+
+![image](https://github.com/user-attachments/assets/298e6512-93fe-4a82-bf0f-44c13d4b001e)
+
+### System hardening
+
+Now, we will disable ssh password auth, change the port and many more. Therefore you will not be able to ssh into the vm with your password!
+Your strong password will be only valid for your https login.
+Therefore ssh into your pve with your key, or use the Web GUI.
+
+```sh
+nano /etc/ssh/sshd_config.d/10-custom-settings.conf
+```
+
+```sh
+Port 2242
+PasswordAuthentication no
+PermitEmptyPasswords no
+GSSAPIAuthentication no
+X11Forwarding no
+UseDNS no
+PermitRootLogin yes
+ChallengeResponseAuthentication no
+```
+
+```sh
+chmod 600 /etc/ssh/sshd_config.d/10-custom-settings.conf
+systemctl restart ssh
+```
