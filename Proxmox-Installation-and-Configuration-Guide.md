@@ -111,11 +111,13 @@ Some configuration steps will be performed manually to keep the initial setup un
 
 1. Disable enterprise repositories for Proxmox and Ceph.
 2. Enable non-subscription repositories.
+
 ![image](https://github.com/user-attachments/assets/c6117d40-ee80-458b-a780-2e3d2fd5d6dc)
 
 ### Update / Upgrade
 
 Refresh, upgrade, and restart your Proxmox server.
+
 ![image](https://github.com/user-attachments/assets/40249c2c-0813-4d8b-bef4-2fb44c95541a)
 
 ### System Hardening
@@ -154,7 +156,7 @@ Snippets will be needed later for cloud-init VMs.
 
 
 
-
+---
 
 
 ## Networking
