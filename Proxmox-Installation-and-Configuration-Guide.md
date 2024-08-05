@@ -1,8 +1,79 @@
+## 📚 Table of Contents
+
+- [Overview](#-overview)
+- [Prerequisites](#-prerequisites)
+- [Installation Steps](#-installation-steps)
+  - [Step 1: Boot from Installation Media](#step-1-boot-from-installation-media)
+  - [Step 2: Choose Installation Target](#step-2-choose-installation-target)
+  - [Step 3: Configure System Password and Network](#step-3-configure-system-password-and-network)
+  - [Step 4: Complete Installation](#step-4-complete-installation)
+- [Accessing the Web Interface](#-accessing-the-web-interface)
+- [Next Steps](#-next-steps)
+- [Troubleshooting](#-troubleshooting)
+
+## 🌟 Overview
+
+This guide details the installation and configuration of Proxmox VE, a powerful open-source server virtualization management solution. The following sections will walk through the necessary steps to set up Proxmox, ensuring a robust and flexible virtualization environment.
+
+## 📋 Prerequisites
+
+- Proxmox VE installation media (USB/DVD)
+- A physical server or a virtual machine with at least one disk
+- Basic understanding of network configuration
+- An SSH key pair for secure communication
+
+## 🛠 Installation Steps
+
+### Step 1: Boot from Installation Media
+
+1. Insert the Proxmox VE installation media into the server.
+2. Boot the server from the installation media.
+3. Select the Proxmox VE installer from the boot menu.
+
+### Step 2: Choose Installation Target
+
+During the installation process, you will be prompted to select the target disk for installation. It is highly recommended to use ZFS, even with a single disk, to take advantage of its features like snapshots and checksumming.
+
 ![Screenshot 2024-07-27 at 09 27 52](https://github.com/user-attachments/assets/b4a6ec30-9544-4c1f-b41f-4eede299e5d4)
+
+**Note:** It is recommended to use ZFS (raid0) even with a single disk. You can adjust additional settings if needed, but the default ZFS configuration is suitable for most setups.
+
+### Step 3: Configure System Password and Network
+
+#### System Password
+
+Set the system password to `Temp#1234`. This is a temporary password to facilitate automation and will be changed later in the guide. This simplifies the automation steps and ensures consistency across your setup.
 
 ![Screenshot 2024-07-27 at 09 30 29](https://github.com/user-attachments/assets/4aaa82e8-6b95-44a1-851b-75cdd654958d)
 
+**Recommendation:** Use `Temp#1234` as the initial password. This facilitates automation and consistency across the setup. Key-based SSH authentication will be configured later, and password authentication will be disabled for enhanced security.
+
+#### Network Configuration
+
+Configure the network settings according to your environment. For this guide, we use the following settings:
+
+**Network Settings:** 
+- Static IP: `192.168.1.210`
+- Gateway/DNS: `192.168.1.1`
+- Hostname: `pve-demo.demo.default`
+
 ![Screenshot 2024-07-27 at 09 34 31](https://github.com/user-attachments/assets/44fc3547-16cd-4bb9-8ec7-b376525fc566)
+
+**Additional Details:**
+- **Network Configuration:** Ensure the server is connected to the default network `192.168.1.1/24`. The static IP `192.168.1.210` is assigned for the Proxmox host.
+- **Hostname Consideration:** It is advisable not to use your public domain internally. Instead, use a subdomain or an internal naming convention like `demo.default`. In this guide, we use `demo.default` for the internal network. Other internal networks include `demo.mgmt` and `demo.dmz`.
+
+Adapt these settings to fit your network. Using a subdomain like `demo.default` for internal networks is advisable.
+
+### Step 4: Complete Installation
+
+Once the configuration is complete, proceed with the installation. After the installation finishes, the system will reboot.
+
+## 🌐 Accessing the Web Interface
+
+After rebooting, access the Proxmox VE web interface using the following URL:
+
+[https://192.168.1.210:8006](https://192.168.1.210:8006)
 
 ![image](https://github.com/user-attachments/assets/8493547b-9f1d-41ba-839e-6140bd3afedb)
 
