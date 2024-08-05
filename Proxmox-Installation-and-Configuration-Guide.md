@@ -34,7 +34,7 @@ This guide details the installation and configuration of Proxmox VE, a powerful 
 
 During the installation process, you will be prompted to select the target disk for installation. It is highly recommended to use ZFS, even with a single disk, to take advantage of its features like snapshots and checksumming.
 
-![Screenshot 2024-07-27 at 09 27 52](https://github.com/user-attachments/assets/b4a6ec30-9544-4c1f-b41f-4eede299e5d4)
+[![Screenshot 2024-07-27 at 09 27 52](https://github.com/user-attachments/assets/b4a6ec30-9544-4c1f-b41f-4eede299e5d4)](https://github.com/user-attachments/assets/b4a6ec30-9544-4c1f-b41f-4eede299e5d4)
 
 **Note:** It is recommended to use ZFS (raid0) even with a single disk. You can adjust additional settings if needed, but the default ZFS configuration is suitable for most setups.
 
@@ -44,7 +44,7 @@ During the installation process, you will be prompted to select the target disk 
 
 Set the system password to `Temp#1234`. This is a temporary password to facilitate automation and will be changed later in the guide. This simplifies the automation steps and ensures consistency across your setup.
 
-![Screenshot 2024-07-27 at 09 30 29](https://github.com/user-attachments/assets/4aaa82e8-6b95-44a1-851b-75cdd654958d)
+[![Screenshot 2024-07-27 at 09 30 29](https://github.com/user-attachments/assets/4aaa82e8-6b95-44a1-851b-75cdd654958d)](https://github.com/user-attachments/assets/4aaa82e8-6b95-44a1-851b-75cdd654958d)
 
 **Recommendation:** Use `Temp#1234` as the initial password. This facilitates automation and consistency across the setup. Key-based SSH authentication will be configured later, and password authentication will be disabled for enhanced security.
 
@@ -57,7 +57,7 @@ Configure the network settings according to your environment. For this guide, we
 - Gateway/DNS: `192.168.1.1`
 - Hostname: `pve-demo.demo.default`
 
-![Screenshot 2024-07-27 at 09 34 31](https://github.com/user-attachments/assets/44fc3547-16cd-4bb9-8ec7-b376525fc566)
+[![Screenshot 2024-07-27 at 09 34 31](https://github.com/user-attachments/assets/44fc3547-16cd-4bb9-8ec7-b376525fc566)](https://github.com/user-attachments/assets/44fc3547-16cd-4bb9-8ec7-b376525fc566)
 
 **Additional Details:**
 - **Network Configuration:** Ensure the server is connected to the default network `192.168.1.1/24`. The static IP `192.168.1.210` is assigned for the Proxmox host.
@@ -112,13 +112,13 @@ Some configuration steps will be performed manually to keep the initial setup un
 1. Disable enterprise repositories for Proxmox and Ceph.
 2. Enable non-subscription repositories.
 
-![image](https://github.com/user-attachments/assets/c6117d40-ee80-458b-a780-2e3d2fd5d6dc)
+[![image](https://github.com/user-attachments/assets/c6117d40-ee80-458b-a780-2e3d2fd5d6dc)](https://github.com/user-attachments/assets/c6117d40-ee80-458b
 
 ### Update / Upgrade
 
 Refresh, upgrade, and restart your Proxmox server.
 
-![image](https://github.com/user-attachments/assets/40249c2c-0813-4d8b-bef4-2fb44c95541a)
+[![image](https://github.com/user-attachments/assets/40249c2c-0813-4d8b-bef4-2fb44c95541a)](https://github.com/user-attachments/assets/40249c2c-0813-4d8b-bef4-2fb44c95541a)
 
 ### System Hardening
 
@@ -151,8 +151,7 @@ When using `Include /etc/ssh/sshd_config.d/*.conf`, the first obtained value for
 
 Snippets will be needed later for cloud-init VMs.
 
-![image](https://github.com/user-attachments/assets/f40c426f-3408-43ef-869d-b642223dbca9)
-
+[![image](https://github.com/user-attachments/assets/f40c426f-3408-43ef-869d-b642223dbca9)](https://github.com/user-attachments/assets/f40c426f-3408-43ef-869d-b642223dbca9)
 
 
 
