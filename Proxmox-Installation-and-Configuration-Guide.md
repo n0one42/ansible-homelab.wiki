@@ -77,48 +77,55 @@ After rebooting, access the Proxmox VE web interface using the following URL:
 
 ![image](https://github.com/user-attachments/assets/8493547b-9f1d-41ba-839e-6140bd3afedb)
 
-In order to proceed, you need to upload your pub key to the server.
+You should see the Proxmox VE interface with the node named `pve-demo` and the default network configuration (`vmbr0`).
 
-### Simple
-`ssh-copy-id -i ~/.ssh/id_ed25519.pub root@192.168.1.210`
+## 🔑 Copying SSH Key to the Server
 
-### Advanced (Yubikey)
+To secure access, the next step is to copy your SSH key to the Proxmox server. This allows for secure, key-based authentication.
 
-`ssh-copy-id -i ~/.ssh/id_ecdsa_sk.pub root@192.168.1.210`
+### Simple Method
 
-Hint!
-For the highest security, YubiKey is recommended. YubiKey requires touch!
+```sh
+ssh-copy-id -i ~/.ssh/id_ed25519.pub root@192.168.1.210
+```
 
-## Manual Configuration
+### Advanced Method (YubiKey)
 
-To avoid overextended automation for one time configuration, I will let it uncomplicated. Therefore you have to configure some parts manually. In the future, I will probably also automate this part but for now, it will remain a manual process. Therefore, the Password at the installation should remain `Temp#1234` to have the opportunity to automate this part also.
+```sh
+ssh-copy-id -i ~/.ssh/id_ecdsa_sk.pub root@192.168.1.210
+```
+
+**Hint:** For the highest security, using a YubiKey is recommended. The YubiKey requires touch for authentication, adding an extra layer of security.
+
+If you have not created an SSH key yet, please refer to the [Creating SSH Keys Guide](link_to_creating_ssh_keys_page). This guide includes instructions for generating both standard SSH keys and YubiKey-based keys.
+
+## 🔒 Changing the Password
+
+After copying the SSH key, change the default password to a strong one. Two-factor authentication (2FA) is also recommended for enhanced security.
+
+## ⚙️ Manual Configuration
+
+Some configuration steps will be performed manually to keep the initial setup uncomplicated. This may be automated in the future, hence the use of the temporary password `Temp#1234` during installation.
 
 ### Set Repositories
-- Disable enterprise repositories for proxmox and ceph.
-- Enable non-subscription repositories.
+
+1. Disable enterprise repositories for Proxmox and Ceph.
+2. Enable non-subscription repositories.
 ![image](https://github.com/user-attachments/assets/c6117d40-ee80-458b-a780-2e3d2fd5d6dc)
 
 ### Update / Upgrade
 
-- Refresh, Upgrade and restart your proxmox
+Refresh, upgrade, and restart your Proxmox server.
 ![image](https://github.com/user-attachments/assets/40249c2c-0813-4d8b-bef4-2fb44c95541a)
 
-### Password
+### System Hardening
 
-Set a rly strong password. You can also enable TFA(2fa) if you want.
-
-![image](https://github.com/user-attachments/assets/298e6512-93fe-4a82-bf0f-44c13d4b001e)
-
-### System hardening
-
-Now, we will disable ssh password auth, change the port and many more. Therefore you will not be able to ssh into the vm with your password!
-Your strong password will be only valid for your https login.
-Therefore ssh into your pve with your key, or use the Web GUI.
+Now, disable SSH password authentication, change the SSH port, and apply other security measures. SSH into your Proxmox VE with your key or use the Web GUI.
 
 ```sh
 nano /etc/ssh/sshd_config.d/10-custom-settings.conf
 ```
-
+Add the following configuration:
 ```sh
 Port 2222
 PasswordAuthentication no
@@ -129,20 +136,26 @@ UseDNS no
 PermitRootLogin yes
 ChallengeResponseAuthentication no
 ```
-
+Then, apply the changes:
 ```sh
 chmod 600 /etc/ssh/sshd_config.d/10-custom-settings.conf
 systemctl restart ssh
 ```
 
 #### Hint
-When using `Include /etc/ssh/sshd_config.d/*.conf`, the first obtained value for each configuration parameter is used, even if it appears later in the configuration files. So in this example, if 10-settings has Port 22 and 20-settings has Port 2222, the effective port will be 22 because it appears first in the configuration files.
-So in summary, when using the Include directive to load additional configuration files, the order of the files matters. The settings in the file that is processed first will take precedence, even if a different value for the same setting appears in a file processed later.
+When using `Include /etc/ssh/sshd_config.d/*.conf`, the first obtained value for each configuration parameter is used, even if it appears later in the configuration files. So in this example, if `10-settings` has `Port 22` and `20-settings` has `Port 2222`, the effective port will be `22` because it appears first in the configuration files. The order of the files matters when using the Include directive; the settings in the file processed first take precedence.
 
 ### Enabling Snippets
-We will need this later on for our cloud-init vms.
+
+Snippets will be needed later for cloud-init VMs.
 
 ![image](https://github.com/user-attachments/assets/f40c426f-3408-43ef-869d-b642223dbca9)
+
+
+
+
+
+
 
 ## Networking
 
