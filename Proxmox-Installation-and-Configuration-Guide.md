@@ -154,13 +154,13 @@ Snippets will be needed later for cloud-init VMs.
 ![image](https://github.com/user-attachments/assets/f40c426f-3408-43ef-869d-b642223dbca9)
 
 ## 🌐 Network Configuration
+For the advanced route, you must ensure your Proxmox setup includes 2 VLAN tags: one for infrastructure management and one for a DMZ network. This step is not required for the simple route.
 
 The network configuration involves creating VLANs, bonds, and bridges. This image provides a short overview:
-For the advanced route, you must ensure your Proxmox setup includes 2 VLAN tags: one for infrastructure management and one for a DMZ network. This step is not required for the simple route.
 
 ![352803968-b4aa2b16-3f3d-4f49-85f7-a1cbaff322c2](https://github.com/user-attachments/assets/f41635d2-b616-40d1-94af-2c9cc6f4a89c)
 
-For detailed instructions on setting up the router, switch, and VLAN configuration, please refer to the respective topic in the documentation. 
+For detailed instructions on setting up the router, switch, and VLAN configuration, please refer to the respective topic in the documentation. (Link later) 
 
 **Note:** Depending on whether you follow the simple or advanced route, the configuration will vary. This documentation uses the advanced configuration by default.
 
