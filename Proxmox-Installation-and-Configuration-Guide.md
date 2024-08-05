@@ -57,7 +57,7 @@ Configure the network settings according to your environment. For this guide, we
 - Gateway/DNS: `192.168.1.1`
 - Hostname: `pve-demo.demo.default`
 
-[![Screenshot 2024-07-27 at 09 34 31](https://github.com/user-attachments/assets/44fc3547-16cd-4bb9-8ec7-b376525fc566)](https://github.com/user-attachments/assets/44fc3547-16cd-4bb9-8ec7-b376525fc566)
+[![352707892-44fc3547-16cd-4bb9-8ec7-b376525fc566](https://github.com/user-attachments/assets/6122764e-24b0-4ad4-86a0-a40db37d0ee4)](https://github.com/user-attachments/assets/6122764e-24b0-4ad4-86a0-a40db37d0ee4)
 
 **Additional Details:**
 - **Network Configuration:** Ensure the server is connected to the default network `192.168.1.1/24`. The static IP `192.168.1.210` is assigned for the Proxmox host.
