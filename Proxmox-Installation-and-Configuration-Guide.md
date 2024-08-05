@@ -112,13 +112,13 @@ Some configuration steps will be performed manually to keep the initial setup un
 1. Disable enterprise repositories for Proxmox and Ceph.
 2. Enable non-subscription repositories.
 
-[![image](https://github.com/user-attachments/assets/c6117d40-ee80-458b-a780-2e3d2fd5d6dc)](https://github.com/user-attachments/assets/c6117d40-ee80-458b
+[![image](https://github.com/user-attachments/assets/c6117d40-ee80-458b-a780-2e3d2fd5d6dc)](https://github.com/user-attachments/assets/c6117d40-ee80-458b-a780-2e3d2fd5d6dc)
 
 ### Update / Upgrade
 
 Refresh, upgrade, and restart your Proxmox server.
 
-[![image](https://github.com/user-attachments/assets/40249c2c-0813-4d8b-bef4-2fb44c95541a)](https://github.com/user-attachments/assets/40249c2c-0813-4d8b-bef4-2fb44c95541a)
+![image](https://github.com/user-attachments/assets/40249c2c-0813-4d8b-bef4-2fb44c95541a)
 
 ### System Hardening
 
@@ -151,8 +151,7 @@ When using `Include /etc/ssh/sshd_config.d/*.conf`, the first obtained value for
 
 Snippets will be needed later for cloud-init VMs.
 
-[![image](https://github.com/user-attachments/assets/f40c426f-3408-43ef-869d-b642223dbca9)](https://github.com/user-attachments/assets/f40c426f-3408-43ef-869d-b642223dbca9)
-
+![image](https://github.com/user-attachments/assets/f40c426f-3408-43ef-869d-b642223dbca9)
 
 
 ---
