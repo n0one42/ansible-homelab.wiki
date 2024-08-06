@@ -32,31 +32,46 @@ ssh-keygen -o -a 100 -t ed25519 -C "HomeLab" -f ~/.ssh/id_ed25519
 
 ### SSH Key Generation with YubiKey
 
-1. **Install required software**:
-   - On Linux, you can install `yubikey-manager` and `ykman`:
-     
-     |||sh
-     sudo apt-get install yubikey-manager yubikey-personalization
-     |||
+<details>
+<summary>🪟 Windows (W.I.P)</summary>
+</details>
 
-   - On macOS, you can use Homebrew:
+<details>
+<summary>🍏 MacOS (W.I.P)</summary>
+</details>
 
-     |||sh
-     brew install yubikey-manager yubikey-personalization
-     |||
+<details>
+<summary>🐧 Arch Linux</summary>
 
-2. **Insert your YubiKey** into a USB port on your local machine.
-3. **Run the following command** to generate a new SSH key pair stored on your YubiKey:
+#### Requirements
 
-```sh
-ykman piv generate-key --algorithm RSA2048 --slot 9a --pin-policy ALWAYS --touch-policy ALWAYS
-ykman piv generate-certificate --slot 9a --subject "CN=HomeLab" --valid-days 365 --pin 123456
-ykman piv export-certificate --slot 9a ~/.ssh/yubikey-cert.pem
-ssh-keygen -D /usr/local/lib/libykcs11.dylib -e > ~/.ssh/id_yubikey.pub
-```
+- YubiKey with FIDO2 support
 
-4. **When prompted**, enter the PIN for your YubiKey. The default PIN is `123456`.
-5. **Your SSH keys will be generated** and stored on your YubiKey, with the public key saved to `~/.ssh/id_yubikey.pub`.
+- Packages
+  - ```sh
+    sudo pacman -S libfido2
+    ```
+
+#### Generating a FIDO2 SSH Key
+
+1. **Plug in your YubiKey**.
+
+2. **Generate a new SSH key**:
+   ```sh
+   ssh-keygen -t ecdsa-sk -O resident
+   # Alternative (but recommended)
+   ssh-keygen -t ecdsa-sk -O resident -O application=ssh:HomeLab -C "HomeLab"
+   ```
+
+3. **Follow the prompts** to touch your YubiKey and optionally set a passphrase.
+
+</details>
+
+
+
+---
+---
+---
 
 ## 🔍 Verifying SSH Key Generation
 
@@ -78,58 +93,3 @@ This confirms that your SSH keys have been generated and are ready for use.
 
 For more detailed information on using SSH keys with your Proxmox setup, refer to the [Setup Guide](Setup-Guide).
 
-
-
-
----
----
----
-
-# SSH Key Generation Guide
-
-This guide will walk you through the process of generating SSH keys for secure access to your VMs. We'll also cover the use of a YubiKey for enhanced security.
-
-## Standard SSH Key Generation
-
-1. Open a terminal on your local machine.
-2. Run the following command:
-
-```bash
-   ssh-keygen -o -a 100 -t ed25519 -C "HomeLab" -f ~/.ssh/id_ed25519
-```
-
-3. When prompted, you can enter a secure passphrase. However, for demonstration purposes and based on our security requirements, we’ll leave the passphrase empty. Simply press Enter to skip the passphrase.
-4. Your SSH keys will be generated in the location (`~/.ssh/id_ed25519` and `~/.ssh/id_ed25519.pub`).
-
-# W.I.P
-
-## Using a YubiKey for SSH Authentication
-
-For enhanced security, you can use a YubiKey to store your SSH keys:
-
-1. Insert your YubiKey into your computer.
-2. Install the required software:
-
-```bash
-   sudo apt install yubikey-manager
-```
-
-3. Generate a new key on your YubiKey:
-
-```bash
-   ykman openpgp keys set-touch aut on
-   gpg --card-edit
-```
-
-4. Follow the prompts to generate a new key.
-5. Export your public key:
-
-```bash
-   gpg --export-ssh-key your_key_id
-```
-
-Remember to keep your YubiKey and its PIN secure, as they will be required for SSH authentication.
-
-## Next Steps
-
-Once you have generated your SSH keys, you'll use them in the VM template creation and deployment processes. Make sure to add your public key to the authorized_keys file on your VMs for passwordless authentication.
