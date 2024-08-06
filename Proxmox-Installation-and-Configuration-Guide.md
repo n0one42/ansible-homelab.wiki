@@ -195,6 +195,16 @@ For detailed instructions on setting up the router, switch, and VLAN configurati
 
 Now, you should be able to access the Web GUI of Proxmox under the address: [https://10.0.5.10:8006](https://10.0.5.10:8006)
 
+6. **Update Hosts File, DNS and Search Domain**
+
+To make the configuration consistent, update the hosts file to reflect the changes using the GUI:
+
+![image](https://github.com/user-attachments/assets/0fb3c623-df01-4b3a-9d07-1bdae09c7500)
+
+Also, set the search domain accordingly:
+
+![image](https://github.com/user-attachments/assets/7cb2c052-ff43-4f2d-b771-f9a097779357)
+
 ---
 
 > [!IMPORTANT]
