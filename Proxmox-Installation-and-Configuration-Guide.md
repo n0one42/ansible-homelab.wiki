@@ -99,7 +99,7 @@ ssh-copy-id -i ~/.ssh/id_ecdsa_sk.pub root@192.168.1.210
 > [!TIP]
 > For the highest security, using a YubiKey is recommended. The YubiKey requires touch for authentication, adding an extra layer of security.
 
-If you have not created an SSH key yet, please refer to the [Creating SSH Keys Guide](link_to_creating_ssh_keys_page). This guide includes instructions for generating both standard SSH keys and YubiKey-based keys.
+If you have not created an SSH key yet, please refer to the [Creating SSH Keys Guide](https://github.com/n0one42/ansible-homelab/wiki/%F0%9F%94%90-SSH-Key-Generation-Guide). This guide includes instructions for generating both standard SSH keys and YubiKey-based keys.
 
 ## 🔒 Changing the Password
 
