@@ -164,9 +164,8 @@ For detailed instructions on setting up the router, switch, and VLAN configurati
 
 **Note:** Depending on whether you follow the simple or advanced route, the configuration will vary. This documentation uses the advanced configuration by default.
 
-### !WARNING!
-
-We will now set up the advanced version. Changing this can lead to an unreachable Proxmox VE server over the network. (Serial or direct attachment will still work).
+> [!CAUTION]
+> We will now set up the advanced version. Changing this can lead to an unreachable Proxmox VE server over the network. (Serial or direct attachment will still work).
 
 **Note:** In this setup, there is only one physical network port. A bond will still work with one port, and we will create the requirements if an additional network card is added in the future.
 
