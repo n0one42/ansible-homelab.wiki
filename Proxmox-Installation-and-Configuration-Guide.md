@@ -36,7 +36,8 @@ During the installation process, you will be prompted to select the target disk 
 
 [![Screenshot 2024-07-27 at 09 27 52](https://github.com/user-attachments/assets/b4a6ec30-9544-4c1f-b41f-4eede299e5d4)](https://github.com/user-attachments/assets/b4a6ec30-9544-4c1f-b41f-4eede299e5d4)
 
-**Note:** It is recommended to use ZFS (raid0) even with a single disk. You can adjust additional settings if needed, but the default ZFS configuration is suitable for most setups.
+> [!NOTE] 
+> It is recommended to use ZFS (raid0) even with a single disk. You can adjust additional settings if needed, but the default ZFS configuration is suitable for most setups.
 
 ### Step 3: Configure System Password and Network
 
@@ -162,12 +163,12 @@ The network configuration involves creating VLANs, bonds, and bridges. This imag
 
 For detailed instructions on setting up the router, switch, and VLAN configuration, please refer to the respective topic in the documentation. (Link later) 
 
-**Note:** Depending on whether you follow the simple or advanced route, the configuration will vary. This documentation uses the advanced configuration by default.
+> [!NOTE] 
+> Depending on whether you follow the simple or advanced route, the configuration will vary. This documentation uses the advanced configuration by default.
+> In this setup, there is only one physical network port. A bond will still work with one port, and we will create the requirements if an additional network card is added in the future.
 
 > [!CAUTION]
 > We will now set up the advanced version. Changing this can lead to an unreachable Proxmox VE server over the network. (Serial or direct attachment will still work).
-
-**Note:** In this setup, there is only one physical network port. A bond will still work with one port, and we will create the requirements if an additional network card is added in the future.
 
 ### Steps:
 
