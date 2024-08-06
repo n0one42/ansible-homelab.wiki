@@ -158,7 +158,7 @@ For the advanced route, you must ensure your Proxmox setup includes 2 VLAN tags:
 
 The network configuration involves creating VLANs, bonds, and bridges. This image provides a short overview:
 
-![352803968-b4aa2b16-3f3d-4f49-85f7-a1cbaff322c2](https://github.com/user-attachments/assets/f41635d2-b616-40d1-94af-2c9cc6f4a89c)
+[![352803968-b4aa2b16-3f3d-4f49-85f7-a1cbaff322c2](https://github.com/user-attachments/assets/f41635d2-b616-40d1-94af-2c9cc6f4a89c)](https://github.com/user-attachments/assets/f41635d2-b616-40d1-94af-2c9cc6f4a89c)
 
 For detailed instructions on setting up the router, switch, and VLAN configuration, please refer to the respective topic in the documentation. (Link later) 
 
@@ -173,38 +173,21 @@ We will now set up the advanced version. Changing this can lead to an unreachabl
 ### Steps:
 
 1. **Remove the vmbr0**
-
-
----
-
-
-## Networking
-
-Now it depends if you want an simple or an advanced (recommended) setup. In this guide, I will always use the advanced mode. Therefore you have to set some configurations. First of all, you have to make sure, your proxmox gets the 2 vlan tags. One for infrastructure management, and one for a dmz network.
-![Untitled Diagram](https://github.com/user-attachments/assets/b4aa2b16-3f3d-4f49-85f7-a1cbaff322c2)
-
-Therefore initially your setup would looks like this:
-![image](https://github.com/user-attachments/assets/5a87b2a3-2abe-4039-9802-1e63ee4e07ff)
-
-We will now set up the advanced version. !WARNING! Changing this can lead to an unreachable pve server over the network. (serial / direct attachment will still work).
-Also note, I have in this setup only one physical network port. A bond would still work even with one port. We will just create the requirements if in the future we would add an additional network card.
-
-1. Remove the vmbr0
-
 ![image](https://github.com/user-attachments/assets/4bb9ced1-f58f-49cd-99ce-133998393dc9)
 
-2. Creating the Linux Bond
-
+2. **Creating the Linux Bond**
 ![image](https://github.com/user-attachments/assets/f9ffe1cb-965a-4d41-ad01-35cff0ad860f)
 
-3. Creating the Linux VLANs
+3. **Creating the Linux VLANs**
 
 ![image](https://github.com/user-attachments/assets/5e6db81c-df41-4bcb-a2d8-274b498ac2b8)
 ![image](https://github.com/user-attachments/assets/f9ba9ede-3f48-4f0d-b542-91fcadb1513f)
 
-4. Create the Linux Bridges
+4. **Create the Linux Bridges**
 
 ![image](https://github.com/user-attachments/assets/df402fff-2fb7-41d3-8b66-8605251c8468)
 ![image](https://github.com/user-attachments/assets/65806cec-b42e-4e90-9cec-b0806ae31bc2)
 
-5. Apply Configuration, and now you should be able to access the Web GUI of Proxmox under the address => https://10.0.5.10:8006
+5. **Apply Configuration**
+
+Now, you should be able to access the Web GUI of Proxmox under the address: [https://10.0.5.10:8006](https://10.0.5.10:8006)
