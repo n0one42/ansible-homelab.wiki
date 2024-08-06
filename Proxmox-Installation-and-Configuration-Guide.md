@@ -96,7 +96,8 @@ ssh-copy-id -i ~/.ssh/id_ed25519.pub root@192.168.1.210
 ssh-copy-id -i ~/.ssh/id_ecdsa_sk.pub root@192.168.1.210
 ```
 
-**Hint:** For the highest security, using a YubiKey is recommended. The YubiKey requires touch for authentication, adding an extra layer of security.
+> [!TIP]
+> For the highest security, using a YubiKey is recommended. The YubiKey requires touch for authentication, adding an extra layer of security.
 
 If you have not created an SSH key yet, please refer to the [Creating SSH Keys Guide](link_to_creating_ssh_keys_page). This guide includes instructions for generating both standard SSH keys and YubiKey-based keys.
 
@@ -145,8 +146,8 @@ chmod 600 /etc/ssh/sshd_config.d/10-custom-settings.conf
 systemctl restart ssh
 ```
 
-#### Hint
-When using `Include /etc/ssh/sshd_config.d/*.conf`, the first obtained value for each configuration parameter is used, even if it appears later in the configuration files. So in this example, if `10-settings` has `Port 22` and `20-settings` has `Port 2222`, the effective port will be `22` because it appears first in the configuration files. The order of the files matters when using the Include directive; the settings in the file processed first take precedence.
+> [!NOTE]
+> When using `Include /etc/ssh/sshd_config.d/*.conf`, the first obtained value for each configuration parameter is used, even if it appears later in the configuration files. So in this example, if `10-settings` has `Port 22` and `20-settings` has `Port 2222`, the effective port will be `22` because it appears first in the configuration files. The order of the files matters when using the Include directive; the settings in the file processed first take precedence.
 
 ### Enabling Snippets
 
