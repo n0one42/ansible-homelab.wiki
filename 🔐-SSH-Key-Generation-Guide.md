@@ -78,7 +78,7 @@ ssh-keygen -o -a 100 -t ed25519 -C "HomeLab" -f ~/.ssh/id_ed25519
 After generating the SSH keys, you can verify their existence by listing the files in the `.ssh` directory:
 
 ```sh
-ls -l ~/.ssh/id_ed25519* ~/.ssh/id_yubikey.pub
+ls -l ~/.ssh/id_*
 ```
 
 You should see the following output (or similar):
@@ -86,7 +86,6 @@ You should see the following output (or similar):
 ```sh
 -rw------- 1 user user  411 Dec  1 12:34 /home/user/.ssh/id_ed25519
 -rw-r--r-- 1 user user  101 Dec  1 12:34 /home/user/.ssh/id_ed25519.pub
--rw-r--r-- 1 user user   85 Dec  1 12:35 /home/user/.ssh/id_yubikey.pub
 ```
 
 This confirms that your SSH keys have been generated and are ready for use.
