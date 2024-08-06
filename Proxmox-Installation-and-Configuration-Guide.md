@@ -194,5 +194,7 @@ For detailed instructions on setting up the router, switch, and VLAN configurati
 
 Now, you should be able to access the Web GUI of Proxmox under the address: [https://10.0.5.10:8006](https://10.0.5.10:8006)
 
+---
+
 > [!IMPORTANT]
 > In this setup, Proxmox is installed inside a VM. Therefore, only 2 Linux bridges will be used to represent the VLANs described in the documentation. Instead of having a Linux bond and the Linux VLANs, the configuration will directly use `vmbr5` and `vmbr90`, representing the infrastructure management VLAN and the DMZ VLAN, respectively. This is just a hint to avoid confusion.
