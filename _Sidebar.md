@@ -8,3 +8,4 @@
 * [Ansible Installation]
 * [Hardware Requirements]
 * [Network Prerequisites]
+* [Future Plans](https://github.com/n0one42/ansible-homelab/wiki/Future-Plans)
