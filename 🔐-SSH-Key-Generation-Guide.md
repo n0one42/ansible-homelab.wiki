@@ -90,5 +90,5 @@ You should see the following output (or similar):
 
 This confirms that your SSH keys have been generated and are ready for use.
 
-For more detailed information on using SSH keys with your Proxmox setup, refer to the [Setup Guide](https://github.com/n0one42/ansible-homelab/wiki/Proxmox-Installation-and-Configuration-Guide).
+For more detailed information on using SSH keys with your Proxmox setup, refer to the [Setup Guide](https://github.com/n0one42/ansible-homelab/wiki/Proxmox-Installation-and-Configuration-Guide#-copying-ssh-key-to-the-server).
 
