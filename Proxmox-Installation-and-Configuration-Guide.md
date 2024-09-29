@@ -43,7 +43,7 @@ During the installation process, you will be prompted to select the target disk 
 
 #### System Password
 
-Set the system password to `Temp#1234`. This is a temporary password to facilitate automation and will be changed later in the guide. This simplifies the automation steps and ensures consistency across your setup.
+Set the system password to `Temp#1234`.
 
 [![Screenshot 2024-07-27 at 09 30 29](https://github.com/user-attachments/assets/4aaa82e8-6b95-44a1-851b-75cdd654958d)](https://github.com/user-attachments/assets/4aaa82e8-6b95-44a1-851b-75cdd654958d)
 
