@@ -58,6 +58,9 @@ Configure the network settings according to your environment. For this guide, we
 - Gateway/DNS: `192.168.1.1`
 - Hostname: `pve-demo.demo.default`
 
+**Hint:** This will be rewritten since the best practice is to use subdomains of the real domain eg: `pve-demo.demo-dmz.mydom.com`
+In this case, `demo-dmz` would be the `subdomain`. The Search domain internally set by your router would be: `demo-dmz.mydom.com`
+
 [![352707892-44fc3547-16cd-4bb9-8ec7-b376525fc566](https://github.com/user-attachments/assets/6122764e-24b0-4ad4-86a0-a40db37d0ee4)](https://github.com/user-attachments/assets/6122764e-24b0-4ad4-86a0-a40db37d0ee4)
 
 **Additional Details:**
